@@ -1,0 +1,37 @@
+
+/* Reset some default styles */
+body,   {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  font-size: medium;
+  font-weight: bolder;
+  text-align: center;
+}
+h1,h2{
+  background-color: #f4f4f4;
+  color: #8f1a1a;
+  line-height: 1.6;
+  padding: 20px;
+  text-align: center;
+}
+p{
+  background-color: #f4f4f4;
+  color: rgb(4, 44, 31);
+  line-height: 1.6;
+  padding: 20px;
+  text-align: center;
+    
+
+}
+.box {
+  width: 300px;
+  height: 150px;
+  background-color: #e0f7fa;     /* Content background */
+  padding: 20px;                 /* Space inside the box */
+  border: 5px solid #00796b;     /* Border around padding */
+  margin: 30px;                  /* Space outside the box */
+}
+
+
+
